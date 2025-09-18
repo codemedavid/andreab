@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo & Video Enhancer",
+  "description": "Upload a photo to transform it into a professional headshot using AI, and then generate a stunning, cinematic video from the enhanced image.",
+  "requestFramePermissions": []
+}
